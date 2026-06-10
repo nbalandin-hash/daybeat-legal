@@ -1,6 +1,6 @@
 # Daybeat Privacy Policy
 
-**Effective date:** June 9, 2026  
+**Effective date:** June 10, 2026  
 **App:** Daybeat (Bundle ID: `app.cadence.tasks`)  
 **Contact:** [GitHub Issues](https://github.com/nbalandin-hash/daybeat-legal/issues)
 
@@ -29,8 +29,9 @@ Daybeat may request access to:
 | **Calendar** (optional) | Show calendar events in Today | No — read on device when you grant access |
 | **Face ID / Touch ID** (optional) | Unlock App Lock | No — handled by iOS/macOS Secure Enclave |
 | **Photos** (optional) | Attach images to tasks | Files saved locally / in your iCloud container |
+| **Location** (optional) | Geofence reminders when you arrive or leave a place you set per task | Coordinates stored with the reminder on device; may sync via your iCloud container. We do not receive your location on our servers. |
 
-Location access is declared for a planned geofence feature and is **not used** in the current TestFlight build.
+Location is used only if you add a location reminder to a task and grant permission. You can use Daybeat without location access.
 
 ### Data we do not collect
 
